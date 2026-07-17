@@ -1,0 +1,35 @@
+# Node
+node_modules/
+dist/
+.next/
+.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Environment
+.env
+.env.*
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Build
+build/
+
+# Docker
+*.pid
+
+# Uploads
+uploads/
